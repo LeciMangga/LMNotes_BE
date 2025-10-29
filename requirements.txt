@@ -2,6 +2,9 @@ fastapi
 uvicorn
 sqlalchemy
 pydantic
+pydantic[email]
 pydantic_settings
 asyncpg
 passlib
+python-jose[cryptography]
+python-dotenv
